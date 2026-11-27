@@ -254,3 +254,24 @@ button:focus-visible {
         flex-wrap: wrap;
     }
 }
+
+@media (max-width: 375px) {
+    .container {
+        padding: 16px 14px;
+    }
+
+    .input-area {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    #taskInput,
+    #addBtn {
+        width: 100%;
+    }
+
+    .edit-input {
+        min-width: 0;
+    }
+
+}
